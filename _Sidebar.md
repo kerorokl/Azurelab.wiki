@@ -1,5 +1,4 @@
-sidebar
-1
-2
-3
-4
+Home
+Topic 1
+Topic 2
+Topic 3
